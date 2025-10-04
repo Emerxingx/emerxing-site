@@ -1,0 +1,26 @@
+backend:
+  name: git-gateway
+  branch: main
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+publish_mode: editorial_workflow
+collections:
+  - name: "sitecontent"
+    label: "Site Content"
+    files:
+      - file: "content/content.json"
+        label: "Main Content"
+        name: "contentjson"
+        fields:
+          - { label: "Site", name: "site", widget: "object" }
+          - { label: "Home", name: "home", widget: "object" }
+          - { label: "Solutions", name: "solutions", widget: "object" }
+          - { label: "Services", name: "services", widget: "object" }
+  - name: "news"
+    label: "News"
+    files:
+      - file: "content/content.json"
+        label: "News Posts"
+        name: "newsposts"
+        fields:
+          - { label: "News", name: "news", widget: "object" }

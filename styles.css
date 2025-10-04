@@ -1,0 +1,1 @@
+:root{--bg:#0a1026;--text:#e9eefb;--muted:#b7c1da;--brand:#00338D;--brand3:#0091DA;--card:#0f1530}html,body{margin:0;padding:0;background:linear-gradient(180deg,#0a1026 0%,#0e1740 100%);color:var(--text);font-family:Inter,Arial,sans-serif}a{color:var(--brand3)}

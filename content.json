@@ -1,0 +1,96 @@
+{
+  "site": {
+    "tagline": "Cloud, AI & Industry Solutions\u2014Built for Outcomes",
+    "hero_subtitle": "We help mid-market and enterprise teams modernize on cloud, secure their stack, and deploy industry-ready solutions\u2014without locking into a single vendor."
+  },
+  "home": {
+    "bullets": [
+      "Advisory \u2192 Implementation \u2192 Managed Services",
+      "Go-to-market ready for Partnerships & Acquisitions",
+      "Canada & USA coverage \u2022 Vancouver HQ"
+    ],
+    "playbooks": [
+      {
+        "title": "Copilot Readiness (10 Days)",
+        "desc": "Governance, data readiness, and pilots for business users."
+      },
+      {
+        "title": "Landing Zone in 2 Weeks",
+        "desc": "Secure cloud baseline with cost guardrails."
+      },
+      {
+        "title": "Reality Capture to CDE",
+        "desc": "Field capture integrated with project platforms and ERPs."
+      }
+    ]
+  },
+  "solutions": {
+    "cloud_ai": {
+      "title": "Cloud & AI",
+      "outcomes": "30\u201360% faster deployments, policy-aligned AI pilots, and predictable cloud spend."
+    },
+    "security": {
+      "title": "Security",
+      "outcomes": "Reduced dwell time, audited controls, and executive-level risk reporting."
+    },
+    "data": {
+      "title": "Data & Analytics",
+      "outcomes": "Trusted metrics, accelerated reporting cycles, and self-service analytics."
+    }
+  },
+  "services": {
+    "intro": {
+      "title": "Consulting Services",
+      "subtitle": "End-to-end digital transformation for mid-market and enterprise across construction, financial services, and hospitality.",
+      "specialize_title": "We specialize in:",
+      "bullets": [
+        "Digital Transformation Roadmaps \u2013 aligning business strategy with technology adoption.",
+        "Technology Reseller Services \u2013 partnering with leading OEMs to provide software and cloud solutions.",
+        "Comparative Product Analytics \u2013 objective frameworks, pricing models, and capability assessments to help clients select the right technology."
+      ],
+      "mission": "To empower organizations to make confident, data-driven technology investments.",
+      "vision": "Become the go-to consulting partner for digital adoption, product evaluation, and ROI-driven roadmaps in Canada & North America."
+    },
+    "portfolio": {
+      "sections": [
+        {
+          "title": "Advisory & Roadmaps",
+          "items": [
+            "Current state assessment",
+            "Digital maturity benchmarking",
+            "3\u20135 year roadmaps",
+            "Change management support"
+          ]
+        },
+        {
+          "title": "Technology Reseller Services",
+          "items": [
+            "Authorized reseller",
+            "Bundle consulting + implementation + licenses",
+            "Post-sale training & support"
+          ]
+        },
+        {
+          "title": "Comparative Product Analytics",
+          "items": [
+            "Multi-criteria decision framework",
+            "Capability scoring",
+            "Pricing & TCO analysis",
+            "ROI & risk analysis"
+          ]
+        }
+      ]
+    }
+  },
+  "news": {
+    "posts": [
+      {
+        "title": "EMERXING launches Netlify CMS powered site",
+        "slug": "launch-netlify-cms-site",
+        "date": "2025-10-03",
+        "excerpt": "Our new site launches with Netlify CMS, Netlify Forms, and a partner-agnostic services portfolio.",
+        "body": "<p>We are excited to launch our new site with a no-code editing experience, responsive design, and a services portfolio focused on outcomes.</p>"
+      }
+    ]
+  }
+}
